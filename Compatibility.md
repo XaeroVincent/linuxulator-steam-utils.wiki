@@ -366,11 +366,19 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/493540">Figment</a></td>
+    <td>playable</td>
+    <td>Jan 19, 2026</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/383870">Firewatch</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
     <td></td>
   </tr>
+
+
   <tr>
     <td><a href="https://store.steampowered.com/app/98200">Frozen Synapse</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
