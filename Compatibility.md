@@ -1099,8 +1099,8 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/391540">Undertale</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
+    <td>playable</a></td>
+    <td>January 19, 2026</td>
     <td></td>
   </tr>
   <tr>
