@@ -1100,7 +1100,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   <tr>
     <td><a href="https://store.steampowered.com/app/391540">Undertale</a></td>
     <td>playable</a></td>
-    <td>January 19, 2026</td>
+    <td>Jan 19, 2026</td>
     <td></td>
   </tr>
   <tr>
