@@ -12,7 +12,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/330820">2064: Read Only Memories</a></td>
     <td>playable</td>
     <td>Jan 19, 2026</td>
-    <td>Demo version works. Assume full version works as well.</td>
+    <td>demo version works; assume full games works as well.</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/234940">The 39 Steps</a></td>
