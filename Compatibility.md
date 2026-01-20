@@ -631,9 +631,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
-    <td>broken</td>
-    <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
+    <td>playable patched</td>
+    <td>Jan 19, 2026</td>
+    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a> can be worked around with a DRM-free 'metro' binary and <code>patchelf --set-interpreter `patchelf --print-interpreter ./metro` ./metro</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/287390">Metro Last Light Redux</a></td>
