@@ -1077,9 +1077,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/203160">Tomb Raider (2013)</a></td>
-    <td>broken</td>
-    <td>Jun 19, 2021</td>
-    <td>Crashes at the main menu. Debugging in progress by Alex S.</td>
+    <td>playable</td>
+    <td>Jan 26, 2026</td>
+    <td><code>sysctl compat.linux.use_real_ifnames=1</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286000">Tooth and Tail</a></td>
